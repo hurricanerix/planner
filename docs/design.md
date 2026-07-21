@@ -85,6 +85,7 @@ The app has two pages: **Planner** and **History**.
 * **Settings UI.** Replace the hand-edited config file with an in-app settings page.
 * **Recent work summary.** A rolling summary of the last N days (N configurable) shown on the Planner page — effectively the History page with a preset filter, surfaced for convenience.
 * **Calendar view.** A view showing task progression/history visually over time, enabled by the per-day status record model.
+* **Per-task journal entries.** Allow attaching a journal entry to a specific task (e.g., details about that day's work, or roadblocks discovered). Since the entry is linked to the task rather than just the day, this enables richer history and task-specific views beyond just when a task started/stopped and whether it was worked on.
 * **Configurable day boundary.** Allow setting the day-rollover time (and/or handling timezone travel more gracefully) instead of a fixed local midnight.
 
 ## Technical Details
